@@ -55,7 +55,7 @@ def delete_pokemon(pokemon_id: int, session: SessionDep):
     return
 
 @router.post("/pokemons/{pokemon_id}/upload-image", response_model=PokemonSchema)
-def upload_pokemon_image(pokemon_id: int, file: UploadFile = File(...), session: SessionDep):
+def upload_pokemon_image(pokemon_id: int, session: SessionDep, file: UploadFile = File(...)):
     pokemon = session.get(Pokemon, pokemon_id)
     if not pokemon:
         raise HTTPException(status_code=404, detail="Pokemon not found")
