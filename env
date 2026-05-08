@@ -1,0 +1,6 @@
+DATABASE_URL='postgresql://neondb_owner:npg_V8vdHtMh6FWe@ep-autumn-fire-aqj941b0-pooler.c-8.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require'
+ENV="dev"
+
+SUPABASE_URL=https://fjdcojmlutbqlddtdoly.supabase.co
+SUPABASE_KEY=sb_publishable_sxtd78jQuZVKwP-31e7mow_v8SkMaAk
+SUPABASE_BUCKET=pokemon_web_bucket
